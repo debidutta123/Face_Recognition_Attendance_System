@@ -3,7 +3,7 @@ from tkinter import ttk
 from PIL import Image, ImageTk  
 
 class ChatBot:
-    def __init__(self, root):
+    def __init__(self, root): 
         self.root = root
         self.root.geometry("700x600+0+0")
         self.root.bind("<Return>", self.enter_func)
