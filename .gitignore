@@ -1,0 +1,26 @@
+# Virtual Environment
+myenv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# IDE Files
+.idea/
+.vscode/
+
+# Dataset & Images
+data/
+college_images/
+
+# CSV Files
+attend.csv
+Attendance.csv
+
+# Trained Model Files
+classifier.xml
+haarcascade_frontalface_default.xml
+
+# PowerPoint Files
+*.ppt
+*.pptx
